@@ -3,11 +3,11 @@ The website is a very basic webshop and the database has a N:M-relationship and 
 
 The assignment was to implement
 
-• A relational database with at least two related tables
-• CRUD-functionality
-• Any search function
-• Any filter function
-• Any sorting function
-• Validation of input data
+* A relational database with at least two related tables
+* CRUD-functionality
+* Any search function
+* Any filter function
+* Any sorting function
+* Validation of input data
 
 Demonstration of page (in Swedish) on https://youtu.be/ygUMV47pA3M
